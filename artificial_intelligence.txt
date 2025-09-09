@@ -1,0 +1,9 @@
+Artificial intelligence has grown significantly in recent years. According to reports, the global artificial intelligence market in the year
+20223 has been valued at more than 120 billion dollars and is expected to be more than 500 billion by 2030.
+The dollar will arrive. The number of scientific articles published in the field of artificial intelligence in 2022 was approximately 150 thousand, which is
+By 2010, it shows a growth of more than 500 percent.One of the most important artificial intelligence algorithms are deep neural networks, which use millions of parameters for learning.
+They use For example, the 4-GPT model, which is based on 175 billion parameters, the ability to generate texts
+It has a human quality. Also, the speed of data processing in these models is more than 10 teraflops (10^12 operations in
+(seconds) arrives.Artificial intelligence is used in various fields such as medicine, automotive, finance and content production. For example, in
+Medicine, disease diagnosis systems with more than 95% accuracy have been able to help doctors. In the automotive industry,
+About 80 percent of new cars are equipped with artificial intelligence technologies for semi-automatic driving.
